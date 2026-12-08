@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="336" viewBox="0 0 900 336" role="img" aria-label="Sachin Kamat — UI/UX Lead at Raga AI, CPO at Klarify AI">
+  <defs>
+    <pattern id="grid-light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#80786a" opacity="0.14"/>
+    </pattern>
+  </defs>
+
+  <!-- Paper canvas outer frame with editorial ink offset shadow -->
+  <rect x="6" y="6" width="890" height="326" rx="18" fill="#1c1a16" opacity="0.9"/>
+  <rect x="2" y="2" width="890" height="326" rx="18" fill="#fbf8f1" stroke="#1c1a16" stroke-width="2"/>
+  <rect x="2" y="2" width="890" height="326" rx="18" fill="url(#grid-light)"/>
+
+  <!-- Top editorial bar -->
+  <g transform="translate(28, 24)">
+    <rect x="0" y="0" width="318" height="28" rx="14" fill="#ebe4d6" stroke="#1c1a16" stroke-width="1"/>
+    <circle cx="15" cy="14" r="4.5" fill="#2e8a4b"/>
+    <text x="27" y="18" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.4" fill="#1c1a16">UI/UX LEAD @ RAGA AI · CPO @ KLARIFY AI</text>
+
+    <rect x="572" y="0" width="266" height="28" rx="14" fill="#ffe8a1" stroke="#d8be6a" stroke-width="1"/>
+    <text x="705" y="18" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.4" fill="#4f3b06">OPEN TO EU · CANADA · USA (VISA)</text>
+  </g>
+
+  <!-- Main serif display hook from sachinkamat.com -->
+  <g transform="translate(30, 92)">
+    <!-- Highlighter strip aligned behind "shipped" in Georgia 34px Bold -->
+    <rect x="528" y="-28" width="140" height="35" rx="4" fill="#ffd84a" opacity="0.62"/>
+
+    <text x="0" y="0" font-family="Georgia, 'Times New Roman', Times, serif" font-size="34" font-weight="700" letter-spacing="-0.5" fill="#1c1a16">
+      I run the product. I design it. I <tspan fill="#1c1a16">shipped</tspan> it.
+    </text>
+
+    <!-- Signature sachinkamat.com red pen squiggle under "shipped" -->
+    <path d="M 530 9 Q 554 4 578 9 T 626 8 T 668 7" fill="none" stroke="#e4472b" stroke-width="3.2" stroke-linecap="round"/>
+
+    <!-- Subheadline + credentials -->
+    <text x="0" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#1c1a16">
+      Sachin Kamat <tspan font-weight="400" fill="#4f493f">— Owning the decision, the UX, and production React / TypeScript / Next.js.</tspan>
+    </text>
+    <text x="0" y="61" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#80786a">
+      2x promoted in 7 months (SDE II Dec 2025 -> UI/UX Lead Jul 2026)  ·  Most Valuable Performer Q1 2026  ·  4 Raga AI Awards
+    </text>
+  </g>
+
+  <!-- Right editorial corner stamp (clears trailing period of headline cleanly) -->
+  <g transform="translate(772, 62) rotate(7)">
+    <rect x="0" y="0" width="94" height="42" rx="6" fill="none" stroke="#e4472b" stroke-width="2" stroke-dasharray="4 2"/>
+    <text x="47" y="17" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.8" fill="#e4472b">MVP · Q1 2026</text>
+    <text x="47" y="32" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="700" fill="#e4472b">SHIPPED LIVE</text>
+  </g>
+
+  <!-- Divider rule -->
+  <line x1="28" y1="184" x2="866" y2="184" stroke="#1c1a16" stroke-opacity="0.14" stroke-width="1"/>
+
+  <!-- 4 Receipt / Metric Strip Cards (mirrors proofPoints on sachinkamat.com) -->
+  <g transform="translate(28, 200)">
+    <!-- Cell 1 -->
+    <g transform="translate(0, 0)">
+      <rect x="0" y="0" width="198" height="104" rx="10" fill="#f3eee4" stroke="#1c1a16" stroke-width="1.4"/>
+      <rect x="12" y="12" width="84" height="20" rx="4" fill="#d3e2f4" stroke="#9ebee2" stroke-width="1"/>
+      <text x="54" y="25.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#1a3c63">CLINICALOPS</text>
+      <text x="14" y="58" font-family="Georgia, 'Times New Roman', Times, serif" font-size="25" font-weight="700" fill="#1c1a16">636</text>
+      <text x="68" y="58" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#c23a20">commits (#1)</text>
+      <text x="14" y="79" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#4f493f">6 portals on 1 Turborepo</text>
+      <text x="14" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#4f493f">design system &amp; RBAC</text>
+    </g>
+
+    <!-- Cell 2 -->
+    <g transform="translate(212, 0)">
+      <rect x="0" y="0" width="198" height="104" rx="10" fill="#f3eee4" stroke="#1c1a16" stroke-width="1.4"/>
+      <rect x="12" y="12" width="76" height="20" rx="4" fill="#ffe8a1" stroke="#d8be6a" stroke-width="1"/>
+      <text x="50" y="25.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#4f3b06">CATALYST</text>
+      <text x="14" y="58" font-family="Georgia, 'Times New Roman', Times, serif" font-size="25" font-weight="700" fill="#1c1a16">471</text>
+      <text x="66" y="58" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#c23a20">commits (#2)</text>
+      <text x="14" y="79" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#4f493f">LLM eval UI documented</text>
+      <text x="14" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#4f493f">in NVIDIA NeMo docs</text>
+    </g>
+
+    <!-- Cell 3 -->
+    <g transform="translate(424, 0)">
+      <rect x="0" y="0" width="198" height="104" rx="10" fill="#f3eee4" stroke="#1c1a16" stroke-width="1.4"/>
+      <rect x="12" y="12" width="66" height="20" rx="4" fill="#d5e6c9" stroke="#a3c48e" stroke-width="1"/>
+      <text x="45" y="25.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#1e462a">CANVAS</text>
+      <text x="14" y="58" font-family="Georgia, 'Times New Roman', Times, serif" font-size="25" font-weight="700" fill="#1c1a16">~90%<tspan dx="7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#c23a20">of commits</tspan></text>
+      <text x="14" y="79" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#4f493f">AI agent builder, SSE</text>
+      <text x="14" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#4f493f">&amp; 9-node React Flow DAG</text>
+    </g>
+
+    <!-- Cell 4 -->
+    <g transform="translate(636, 0)">
+      <rect x="0" y="0" width="202" height="104" rx="10" fill="#f3eee4" stroke="#1c1a16" stroke-width="1.4"/>
+      <rect x="12" y="12" width="108" height="20" rx="4" fill="#ffd5c7" stroke="#e2a38d" stroke-width="1"/>
+      <text x="66" y="25.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#632212">IVY + SEGMENT</text>
+      <text x="14" y="58" font-family="Georgia, 'Times New Roman', Times, serif" font-size="25" font-weight="700" fill="#1c1a16">309</text>
+      <text x="68" y="58" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#c23a20">tests · 48h APK</text>
+      <text x="14" y="79" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#4f493f">7:1 WCAG AAA CI gate &amp;</text>
+      <text x="14" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#4f493f">7 AI failure states mapped</text>
+    </g>
+  </g>
+</svg>
