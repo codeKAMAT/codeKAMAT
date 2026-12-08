@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="116" viewBox="0 0 900 116" role="img" aria-label="Hire Sachin Kamat — Open to EU, Canada and US Visa-Sponsored Roles">
+  <rect x="6" y="6" width="890" height="106" rx="16" fill="#f3eee4" opacity="0.35"/>
+  <rect x="2" y="2" width="890" height="106" rx="16" fill="#26221a" stroke="#4b4437" stroke-width="1.8"/>
+
+  <text x="30" y="35" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#ffd84a">OPEN TO VISA-SPONSORED ROLES · GERMANY / EU · CANADA · UNITED STATES</text>
+  <text x="30" y="64" font-family="Georgia, 'Times New Roman', Times, serif" font-size="22" font-weight="700" fill="#f3eee4">Looking for a UI/UX Lead who ships end-to-end?</text>
+  <text x="30" y="87" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#c6beb0">Case studies, writing &amp; resume live at <tspan font-weight="700" fill="#f3eee4">www.sachinkamat.com/hire</tspan> · sachin@sachinkamat.com</text>
+
+  <g transform="translate(718, 34)">
+    <rect x="0" y="0" width="150" height="42" rx="10" fill="#f05d43"/>
+    <text x="75" y="26" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">Let's talk -></text>
+  </g>
+</svg>
